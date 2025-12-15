@@ -1,0 +1,3 @@
+user@gmail.com: домен валиден
+user@nonexist123.com: домен отсутсвует
+user@www.google.com: запись отствует или некорректна
