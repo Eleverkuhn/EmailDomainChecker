@@ -5,7 +5,7 @@
 ---
 Склонировать репозиторий:
 ```bash
-https://github.com/Eleverkuhn/EmailDomainChecker
+git clone https://github.com/Eleverkuhn/EmailDomainChecker
 cd EmailDomainChecker
 ```
 Создать и активировать виртуальное окружение:
