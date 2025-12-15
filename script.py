@@ -1,5 +1,7 @@
 import dns.resolver
 
+from bot import MessageSender
+
 
 class EmailDomainChecker:
     recort_type = "MX"
@@ -35,3 +37,4 @@ if __name__ == "__main__":
     print("Введите несколько email адресов через пробел")
     emails = input()
     EmailDomainChecker(emails).exec()
+    MessageSender().exec()
