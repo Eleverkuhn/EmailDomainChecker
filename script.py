@@ -23,11 +23,17 @@ class EmailDomainChecker:
         try:
             dns.resolver.resolve(domain, self.recort_type)
         except dns.resolver.NXDOMAIN:
-            return f"{email}: домен отсутсвует\n"
+            result = f"{email}: домен отсутсвует\n"
+            print(result)
+            return result
         except dns.resolver.NoAnswer:
-            return f"{email}: запись отствует или некорректна\n"
+            result = f"{email}: запись отствует или некорректна\n"
+            print(result)
+            return result
         else:
-            return f"{email}: домен валиден\n"
+            result = f"{email}: домен валиден\n"
+            print(result)
+            return result
 
     def get_domain(self, email: str) -> str:
         return email.split("@")[1]
