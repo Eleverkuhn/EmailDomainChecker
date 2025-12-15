@@ -1,6 +1,37 @@
-# DomainChecker
+# EmailDomainChecker
 ---
 Скрипт проверяющий список введённых email-адресов на существование MX-записей
+## Запуск
+---
+Склонировать репозиторий:
+```bash
+https://github.com/Eleverkuhn/EmailDomainChecker
+cd EmailDomainChecker
+```
+Создать и активировать виртуальное окружение:
+```bash
+python -m venv my-venv
+source my-venv/bin/activate
+```
+Установить зависимости:
+```bash
+pip install -r requirements.txt
+```
+Создать файл с переменными окружения:
+```bash
+touch .env
+```
+Указать следующие перменные:
+```bash
+BOT_KEY
+CHAT_ID
+```
+Где `BOT_KEY` — ключ для телеграм бота, созданного через @BotFather, a `CHAT_ID` — id приватного телеграм-чата
+
+Запустить скрипт:
+```
+python main.py
+```
 ## Архитектурная задача
 ---
 ###  Сервисы
